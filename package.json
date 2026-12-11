@@ -11,7 +11,14 @@
     "android": "expo start -c --android",
     "ios": "expo start -c --ios",
     "web": "expo start -c --web",
-    "clean": "rm -rf .expo node_modules"
+    "clean": "rm -rf .expo node_modules",
+    "lint": "biome lint .",
+    "lint:fix": "biome lint --write .",
+    "format": "biome format --write .",
+    "biome:check": "biome check .",
+    "biome:fix": "biome check --write .",
+    "biome:ci": "biome ci .",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@rn-primitives/portal": "~1.4.0",
@@ -43,10 +50,9 @@
   },
   "devDependencies": {
     "@babel/core": "^7.26.0",
+    "@biomejs/biome": "^2.6.10",
     "@types/react": "~19.2.10",
     "babel-preset-expo": "~56.0.21",
-    "prettier": "^3.8.3",
-    "prettier-plugin-tailwindcss": "^0.8.0",
     "typescript": "~6.0.3"
   }
 }
