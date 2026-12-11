@@ -1,73 +1,58 @@
-# Minimal Template
+<div align="center">
 
-This is a [React Native](https://reactnative.dev/) project built with [Expo](https://expo.dev/) and [React Native Reusables](https://reactnativereusables.com).
+# Easy React Native Starter
 
-It was initialized using the following command, then the `Minimal (Nativewind)` template was selected when prompted:
+**A production-capable Expo foundation for maintainable cross-platform Android, iOS, and web applications.**
+
+[![Use this template](https://img.shields.io/badge/use%20this%20template-2EA44F?logo=github&logoColor=white)](https://github.com/FonijBuild/easy-react-native-starter/generate)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+
+![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![pnpm](https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=white)
+
+[Contribute](https://github.com/FonijBuild/.github/blob/main/CONTRIBUTING.md) · [Discussions](https://github.com/orgs/FonijBuild/discussions) · [Issues](https://github.com/FonijBuild/easy-react-native-starter/issues)
+
+</div>
+
+> “What do we build for, if not to lessen each other’s hardship?”
+
+## Best for
+
+✅ Android and iOS products from one codebase
+
+✅ Products that need native device capabilities
+
+✅ Mobile-first products with authenticated flows
+
+✅ Projects that may share a backend with web clients
+
+**Not for:** Products whose only required surface is a conventional desktop-first website.
+
+## Features
+
+- Expo Router and typed navigation boundaries
+- Authentication, onboarding, settings, and app-shell foundations
+- Theme, i18n, LTR/RTL, storage, query, form, and validation layers
+- Testing, build profiles, CI, and configuration conventions
+- AI-agent rules, specs, and architecture documentation
+
+## Quick start
+
+**Using Fonij CLI (recommended):**
 
 ```bash
-npx @react-native-reusables/cli@latest init
+npx @fonijbuild/cli create my-product
 ```
 
-## Getting Started
-
-To run the development server:
+**Using GitHub CLI:**
 
 ```bash
-    npm run dev
-    # or
-    yarn dev
-    # or
-    pnpm dev
-    # or
-    bun dev
+gh repo create my-product \
+  --template FonijBuild/easy-react-native-starter \
+  --private --clone
+
+cd my-product
+cp .env.example .env
+pnpm install
+pnpm check
+pnpm dev
 ```
-
-This will start the Expo Dev Server. Open the app in:
-
-- **iOS**: press `i` to launch in the iOS simulator _(Mac only)_
-- **Android**: press `a` to launch in the Android emulator
-- **Web**: press `w` to run in a browser
-
-You can also scan the QR code using the [Expo Go](https://expo.dev/go) app on your device. This project fully supports running in Expo Go for quick testing on physical devices.
-
-## Adding components
-
-You can add more reusable components using the CLI:
-
-```bash
-npx react-native-reusables/cli@latest add [...components]
-```
-
-> e.g. `npx react-native-reusables/cli@latest add input textarea`
-
-If you don't specify any component names, you'll be prompted to select which components to add interactively. Use the `--all` flag to install all available components at once.
-
-## Project Features
-
-- ⚛️ Built with [Expo Router](https://expo.dev/router)
-- 🎨 Styled with [Tailwind CSS](https://tailwindcss.com/) via [Nativewind](https://www.nativewind.dev/)
-- 📦 UI powered by [React Native Reusables](https://github.com/founded-labs/react-native-reusables)
-- 🚀 New Architecture enabled
-- 🔥 Edge to Edge enabled
-- 📱 Runs on iOS, Android, and Web
-
-## Learn More
-
-To dive deeper into the technologies used:
-
-- [React Native Docs](https://reactnative.dev/docs/getting-started)
-- [Expo Docs](https://docs.expo.dev/)
-- [Nativewind Docs](https://www.nativewind.dev/)
-- [React Native Reusables](https://reactnativereusables.com)
-
-## Deploy with EAS
-
-The easiest way to deploy your app is with [Expo Application Services (EAS)](https://expo.dev/eas).
-
-- [EAS Build](https://docs.expo.dev/build/introduction/)
-- [EAS Updates](https://docs.expo.dev/eas-update/introduction/)
-- [EAS Submit](https://docs.expo.dev/submit/introduction/)
-
----
-
-If you enjoy using React Native Reusables, please consider giving it a ⭐ on [GitHub](https://github.com/founded-labs/react-native-reusables). Your support means a lot!
